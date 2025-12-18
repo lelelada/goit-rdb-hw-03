@@ -1,0 +1,11 @@
+SELECT 
+    AVG(`price`)
+FROM `products`;
+
+SELECT 
+    MIN(`price`)
+FROM `products`;
+
+SELECT 
+    MAX(`price`)
+FROM `products`;

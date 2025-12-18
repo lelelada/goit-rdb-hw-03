@@ -1,0 +1,11 @@
+
+SELECT DISTINCT category_id
+FROM products
+
+SELECT DISTINCT price
+FROM products
+
+SELECT price
+FROM products
+ORDER BY price DESC
+LIMIT 10;
